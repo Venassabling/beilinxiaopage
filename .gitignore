@@ -1,0 +1,4 @@
+# Local preview helpers — not needed for GitHub Pages
+server.js
+.claude/
+.DS_Store
